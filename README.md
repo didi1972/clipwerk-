@@ -26,7 +26,7 @@ Dieses Repository enthält **alles**, was man braucht: Quellcode, Bauanleitung, 
 - **Mit einem anderen GitHub-Konto:**
   - Nur ansehen oder eine eigene Kopie: oben rechts auf **Fork** klicken – das Repository ist öffentlich.
   - Direkt hier mitarbeiten: Der Besitzer (`didi1972`) fügt das andere Konto unter **Settings → Collaborators → Add people** hinzu.
-- **Fester Stand:** Jede fertige Version ist als **Tag** gespeichert (z. B. `v1.3.0`, siehe *Tags* bzw. *Releases*). Damit kommt man immer auf genau diesen Stand zurück, egal was später geändert wird.
+- **Fester Stand:** Jede fertige Version liegt zusätzlich in einem eigenen Branch (z. B. `version-1.3.0`, oben links im Branch-Menü). Damit kommt man immer auf genau diesen Stand zurück, egal was später auf `main` geändert wird.
 
 ## Für Entwickler
 
