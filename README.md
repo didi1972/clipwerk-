@@ -18,6 +18,21 @@ Kostenloser Video-Editor für TikTok, Reels, Shorts und YouTube – mit Ein-Klic
 3. Optional: andere Stimmung, Format oder Länge anklicken, oder **Neu mischen**.
 4. **Video speichern** – das Video liegt in **Videos → Clipwerk**.
 
+## Weiterbearbeiten – jederzeit, auch mit einem anderen Konto
+
+Dieses Repository enthält **alles**, was man braucht: Quellcode, Bauanleitung, Setup-Skripte und eine Übergabe-Datei für KI-Assistenten.
+
+- **Mit Claude, Codex oder einem anderen KI-Assistenten:** Repository `didi1972/clipwerk-` verbinden und sagen: *„Lies AGENTS.md und mach dann …“*. Dort steht, wie alles aufgebaut ist.
+- **Mit einem anderen GitHub-Konto:**
+  - Nur ansehen oder eine eigene Kopie: oben rechts auf **Fork** klicken – das Repository ist öffentlich.
+  - Direkt hier mitarbeiten: Der Besitzer (`didi1972`) fügt das andere Konto unter **Settings → Collaborators → Add people** hinzu.
+- **Fester Stand:** Jede fertige Version ist als **Tag** gespeichert (z. B. `v1.3.0`, siehe *Tags* bzw. *Releases*). Damit kommt man immer auf genau diesen Stand zurück, egal was später geändert wird.
+
 ## Für Entwickler
 
-Quellcode in `src/`, Desktop-Hülle in `desktop/`, Setups in `installer/`. Aufbau, Build-Anleitung und Stand stehen in [AGENTS.md](AGENTS.md).
+Quellcode in `src/`, Desktop-Hülle in `desktop/`, Setups in `installer/`. Aufbau, Build-Anleitung, Sicherheitskonzept und Stand stehen in [AGENTS.md](AGENTS.md).
+
+```bash
+python3 build.py vendor/mediabunny.min.cjs   # Browser-Version: dist/Clipwerk-Studio.html
+./tools/build-windows.sh                      # Windows-Setups in dist/
+```
